@@ -1,0 +1,264 @@
+body {
+  background-color: rgb(246, 245, 244);
+}
+
+.container {
+  width: 1440px;
+  height: 3081px;
+  margin: auto;
+  background-color: white;
+
+}
+
+.header {
+  width: 1440px;
+  height: 80px;
+  position: sticky;
+  top: 0;
+  margin: auto;
+  background-color: white;
+}
+
+.cont {
+  width: 1200px;
+  height: 54px;
+  display: flex;
+  padding-left: 120px;
+  padding-right: 120px;
+  align-items: center;
+  justify-content: center;
+
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 16px;
+  color: #000000;
+  padding-top: 13px;
+
+
+
+  label {
+    border-color: white;
+    width: 5%;
+    border: none;
+    margin: 0;
+    padding-bottom: 1px;
+  }
+
+  select {
+
+    font-family: Francois One,
+      sans-serif;
+    font-size: 22px;
+    border-color: white;
+    border: size 0;
+
+  }
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+  padding-left: 50px;
+  padding-right: 550px;
+  width: 263px;
+
+}
+
+.using {
+  width: 105px;
+  white-space: nowrap;
+}
+
+a {
+  text-decoration: none;
+  font-family: Francois One, sans-serif;
+  font-size: 22px;
+  color: #000;
+  letter-spacing: 3%;
+}
+
+.said-bar {
+  padding-left: 120px;
+  margin-top: 70px;
+  width: 385px;
+  height: 462px;
+  position: sticky;
+  top: 150px;
+}
+
+ul {
+  display: block;
+
+
+  li {
+    width: 365px;
+    height: 68px;
+    list-style-type: none;
+    font-family: Francois One, serif;
+    font-size: 36px;
+
+    line-height: 48px;
+    color: #000000;
+    margin-bottom: 70px;
+
+    hr {
+      margin-top: 0;
+
+    }
+  }
+}
+
+main {
+  width: 785px;
+  height: 2931px;
+  margin-left: 540px;
+  padding-right: 120px;
+  gap: 70px;
+  margin-top: -462px;
+  background-image: url(bg-picture.png);
+  background-repeat: no-repeat;
+
+  background-position: right 160px;
+  background-size: auto;
+  background-size: 50%;
+  background-attachment: fixed;
+  transform-origin: center center;
+
+  li {
+    list-style-type: none;
+    font-family: PT Sans, sans-serif;
+    font-size: 28px;
+    line-height: 48px;
+    color: #000000;
+    margin-bottom: 70px;
+
+    hr {
+      width: 90px;
+      height: 5px;
+      color: #000;
+      background: #000;
+      border: none;
+      margin: 0;
+    }
+
+    p {
+      font-family: PT Sans, sans-serif;
+      font-size: 28px;
+      line-height: 48px;
+      color: #000000;
+      margin-top: 40px;
+      width: 785px;
+    }
+  }
+
+  heading {
+    display: flex;
+    width: 477px;
+    height: 76px;
+    font-family: Francois One, serif;
+    font-size: 36px;
+    line-height: 48px;
+    color: #000000;
+    margin-top: 20px;
+    gap: 10px;
+
+    span {
+      width: 100px;
+      height: 20px;
+      font-family: Farro, sans-serif;
+      font-size: 20px;
+      margin-top: -15px;
+    }
+  }
+}
+
+.container1 {
+  width: 1440px;
+  height: 933px;
+  margin: auto;
+  background-color: white;
+}
+
+.heading1 {
+  display: flex;
+  width: 326px;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 0;
+  margin-top: 70px;
+  margin-left: 100px;
+  margin-bottom: 40px;
+
+  hr {
+    width: 90px;
+    height: 5px;
+    color: #000;
+    background: #000;
+    border: none;
+    margin: 0;
+  }
+}
+
+.hr {
+  width: 1200px;
+  height: 1px;
+  margin: auto;
+  background-color: #e5e4e4;
+}
+
+.social {
+  width: 1200px;
+  height: 430px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  place-items: center;
+  align-content: center;
+  margin-left: 110px;
+  grid-gap: 30px;
+  perspective: 1000px;
+  margin-top: -10px;
+  margin-bottom: 25px;
+  z-index: -1;
+
+
+
+
+  .inner {
+    position: relative;
+    width: 260px;
+    height: 180px;
+    transition: transform 0.8s;
+    transform-style: preserve-3d;
+    text-align: center;
+
+
+  }
+}
+
+.inner:hover {
+
+  transform: rotateY(180deg);
+
+}
+
+.front,
+.back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+
+  backface-visibility: hidden;
+
+  img {
+    width: 290px;
+    height: 180px;
+    margin-top: 20px;
+  }
+}
+
+.back {
+
+  transform: rotateY(180deg);
+  filter: invert(100%);
+}
